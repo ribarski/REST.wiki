@@ -4,9 +4,22 @@ Na discussão sobre os desafios no desenvolvimento de aplicações web, uma das 
 padronização traz uma enorme complexidade, mesmo com a existência de protocolos padronizados como o HTTP. Com embasamento nos princípios da arquitetura REST, ou REpresentational State Transfer, esse artigo explorará as praticas e suas soluções para esses desafios.
 
 2 REST
-1. Cliente/Servidor
+
+Nos últimos anos, a utilização dos serviços REST tem crescido de forma constante, "principalmente em APIs púplicas, e ASP.NET Web API é a plataforma ideal para a crianção de aplicações RESTful sob a plataforma .NET da microsoft."(Siécola, 2016, p 3). Seguindo os seguintes princípios e padrões.
+
+2.1 Cliente/Servidor
+
+Escalabilidade e flexibilidade são essenciais nesse pilar. Ao separar as responsabilidades da interface do armazenamento de dados, possibilitamos que os componentes evoluam em sintonia com os avanços da internet.(Fielding, 2000, p. 78). Essa abordagem não apenas otimiza a performance, mas também facilita a adaptação a novas tecnologias, garantindo que o sistema permaneça relevante e eficiente ao longo do tempo.
+
 2. Stateless
-3. Cacheable
+
+Define-se 3 pontos, "visibility" ou visibilidade para identificar a requisição através de um único dado, "reliability", confiabilidade em recuperar falhas parciais e "scalability", escalabilidade aprimorando-a já que o servidor não precisa mais gerenciar o uso de recurso, simplificando e liberando outras requisições (Fielding, 2000, p. 79). Nesse caso uma requisição HTTP indefere outra distribuindo a garga de trabalho na aplicação.
+ 
+3. Cache
+
+Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
+
+
 4. Interface Uniforme
 5. Sistema de Camadas
 6. Código sob-demanda
@@ -15,10 +28,9 @@ padronização traz uma enorme complexidade, mesmo com a existência de protocol
 
 4 REFERÊNCIAS BIBLIOGRÁFICAS
 
+
+FIELDING, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. 2000. Disponível em: https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf. Acesso em: 17 out. 2024.
+
 LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www.alura.com.br/artigos/rest-conceito-e-fundamentos. Acesso em: 17 out. 2024.
 
-https://www.codecademy.com/article/what-is-rest
-
-https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
-
-https://github.com/free-educa/books/blob/main/books/Web%20Services%20REST%20com%20ASP%20.NET%20Web%20API%20e%20Windows%20Azure.pdf
+SIÉCOLA, Paulo. Web Services REST com ASP.NET Web API e Windows Azure. 2016. Disponível em: https://github.com/free-educa/books/blob/main/books/Web%20Services%20REST%20com%20ASP%20.NET%20Web%20API%20e%20Windows%20Azure.pdf. Acesso em: 17 out. 2024.
