@@ -19,20 +19,24 @@ Define-se 3 pontos, "visibility" ou visibilidade para identificar a requisição
 
 Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
 
-
 2.4 Interface Uniforme
+
+Ao definir um grupo de regras para a criação de interfaces de comunicação entre sistemas, tem-se, de acordo com Telles (2023), simplicidade e consistência na comunicação com as APIs. A abordagem "Resource-Based", que segue as restrições de interfaces uniformes, tem recursos identificados e manipulados com métodos HTTP específicos claros.
 
 2.5 Sistema de Camadas
 
 2.6 Código sob-demanda
 
+Este princípio permite que aplicações carreguem código no cliente assincronamente, quando ele executar alguma funcionalidade (por isso é sob-demanda). Como argumenta Telles (2023), em vez de carregar todo o código de uma funcionalidade no carregamento inicial, é possível usar o código sob-demanda e carregar apenas quando necessário. De forma eficiente, economiza-se largura de banda e acelera-se o carregamento inicial da página.
+
 3 CONCLUSÃO
 
 4 REFERÊNCIAS BIBLIOGRÁFICAS
-
 
 FIELDING, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. 2000. Disponível em: https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf. Acesso em: 17 out. 2024.
 
 LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www.alura.com.br/artigos/rest-conceito-e-fundamentos. Acesso em: 17 out. 2024.
 
 SIÉCOLA, Paulo. Web Services REST com ASP.NET Web API e Windows Azure. 2016. Disponível em: https://github.com/free-educa/books/blob/main/books/Web%20Services%20REST%20com%20ASP%20.NET%20Web%20API%20e%20Windows%20Azure.pdf. Acesso em: 17 out. 2024.
+
+TELLES, Diego. Princípios de uma API REST. 2023. Disponível em: https://unicorncoder.medium.com/princ%C3%ADpios-de-uma-api-rest-c8e08c2ba331. Acesso em: 17 out. 2024.
