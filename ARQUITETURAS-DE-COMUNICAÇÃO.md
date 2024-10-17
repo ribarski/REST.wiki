@@ -12,6 +12,7 @@ padronização traz uma enorme complexidade, mesmo com a existência de protocol
 6. Código sob-demanda
 
 3 CONCLUSÃO
+--
 4 REFERÊNCIAS BIBLIOGRÁFICAS
 
 LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www.alura.com.br/artigos/rest-conceito-e-fundamentos. Acesso em: 17 out. 2024.
