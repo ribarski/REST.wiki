@@ -11,18 +11,20 @@ Nos últimos anos, a utilização dos serviços REST tem crescido de forma const
 
 Escalabilidade e flexibilidade são essenciais nesse pilar. Ao separar as responsabilidades da interface do armazenamento de dados, possibilitamos que os componentes evoluam em sintonia com os avanços da internet.(Fielding, 2000, p. 78). Essa abordagem não apenas otimiza a performance, mas também facilita a adaptação a novas tecnologias, garantindo que o sistema permaneça relevante e eficiente ao longo do tempo.
 
-2. Stateless
+2.2 Stateless
 
 Define-se 3 pontos, "visibility" ou visibilidade para identificar a requisição através de um único dado, "reliability", confiabilidade em recuperar falhas parciais e "scalability", escalabilidade aprimorando-a já que o servidor não precisa mais gerenciar o uso de recurso, simplificando e liberando outras requisições (Fielding, 2000, p. 79). Nesse caso uma requisição HTTP indefere outra distribuindo a garga de trabalho na aplicação.
  
-3. Cache
+2.3 Cache
 
 Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
 
 
-4. Interface Uniforme
-5. Sistema de Camadas
-6. Código sob-demanda
+2.4 Interface Uniforme
+
+2.5 Sistema de Camadas
+
+2.6 Código sob-demanda
 
 3 CONCLUSÃO
 
