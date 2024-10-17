@@ -20,3 +20,5 @@ LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www
 https://www.codecademy.com/article/what-is-rest
 
 https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
+
+https://github.com/free-educa/books/blob/main/books/Web%20Services%20REST%20com%20ASP%20.NET%20Web%20API%20e%20Windows%20Azure.pdf
