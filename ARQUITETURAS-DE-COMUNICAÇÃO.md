@@ -1,11 +1,11 @@
 1 INTRODUÇÃO
 
 Na discussão sobre os desafios no desenvolvimento de aplicações web, uma das dificuldades é a comunicação entre sistemas. A busca pela 
-padronização traz uma enorme complexidade, mesmo com a existência de protocolos padronizados como o HTTP. Com embasamento nos princípios da arquitetura REST, ou REpresentational State Transfer, esse artigo explorará as praticas e suas soluções para esses desafios.
+padronização traz uma enorme complexidade, mesmo com a existência de protocolos padronizados como o HTTP. Com embasamento nos princípios da arquitetura REST, ou REpresentational State Transfer, esse artigo explorará as práticas e suas soluções para estes desafios.
 
 2 REST
 
-Nos últimos anos, a utilização dos serviços REST tem crescido de forma constante, "principalmente em APIs púplicas, e ASP.NET Web API é a plataforma ideal para a crianção de aplicações RESTful sob a plataforma .NET da microsoft."(Siécola, 2016, p 3). Seguindo os seguintes princípios e padrões.
+Nos últimos anos, a utilização dos serviços REST tem crescido de forma constante, "principalmente em APIs públicas, e ASP.NET Web API é a plataforma ideal para a crianção de aplicações RESTful sob a plataforma .NET da microsoft."(Siécola, 2016, p 3). Seguindo os princípios e padrões:
 
 2.1 Cliente/Servidor
 
@@ -13,11 +13,11 @@ Escalabilidade e flexibilidade são essenciais nesse pilar. Ao separar as respon
 
 2.2 Stateless
 
-Define-se 3 pontos, "visibility" ou visibilidade para identificar a requisição através de um único dado, "reliability", confiabilidade em recuperar falhas parciais e "scalability", escalabilidade aprimorando-a já que o servidor não precisa mais gerenciar o uso de recurso, simplificando e liberando outras requisições (Fielding, 2000, p. 79). Nesse caso uma requisição HTTP indefere outra distribuindo a garga de trabalho na aplicação.
+Define-se 3 pontos, "visibility", visibilidade para identificar a requisição através de um único dado, "reliability", confiabilidade em recuperar falhas parciais e "scalability", escalabilidade, pois o servidor não precisa mais gerenciar o uso de recurso, simplificando e liberando outras requisições (Fielding, 2000, p. 79). Neste caso, uma requisição HTTP indefere outra distribuindo a carga de trabalho na aplicação.
  
 2.3 Cache
 
-Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
+Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto, o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor, por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
 
 2.4 Interface Uniforme
 
@@ -25,11 +25,15 @@ Ao definir um grupo de regras para a criação de interfaces de comunicação en
 
 2.5 Sistema de Camadas
 
+Organizando o sistema em camadas diferentes e particulares e padronizando a comunicação entre elas (além da colaboração das interfaces uniformes), organiza-se e simplifica-se sistemas que antes, por serem robustos, eram muito complexos. Como cita Telles (2023), isto promove a modularidade, escalabilidade e flexibilidade, alcançando uma arquitetura eficaz e de fácil manutenção.
+
 2.6 Código sob-demanda
 
 Este princípio permite que aplicações carreguem código no cliente assincronamente, quando ele executar alguma funcionalidade (por isso é sob-demanda). Como argumenta Telles (2023), em vez de carregar todo o código de uma funcionalidade no carregamento inicial, é possível usar o código sob-demanda e carregar apenas quando necessário. De forma eficiente, economiza-se largura de banda e acelera-se o carregamento inicial da página.
 
 3 CONCLUSÃO
+
+É evidente que, para desenvolver-se uma fundação sólida para um software sério, é preciso também de uma arquitetura sólida e amplamente praticada pelo mercado. A arquitetura REST destaca-se das demais nisso, principalmente na comunicação entre sistemas. Analisando os princípios fundamentais anteriores, como a separação de cliente e servidor, o statelessness, o uso de cache, a interface uniforme, a estrutura em camadas e o código sob-demanda - evidencia não apenas a simplicidade e a flexibilidade da abordagem, mas também sua capacidade de escalar conforme as necessidades do ambiente digital evoluem. Quando as aplicações modernas ficam cada vez mais complexas, exigentes e abrangentes, adotar a arquitetura REST garante performance, eficiência, agilidade, responsividade e manutenibilidade - um modelo não apenas para o desenvolvimento e avaliação de novas funcionalidades, mas também para a identificação e compreensão de funcionalidades quebradas.
 
 4 REFERÊNCIAS BIBLIOGRÁFICAS
 
