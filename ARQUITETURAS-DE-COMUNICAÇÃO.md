@@ -40,6 +40,6 @@ Este princípio permite que aplicações carreguem código no cliente assincrona
 
 FIELDING, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. 2000. Disponível em: https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf. Acesso em: 17 out. 2024.
 
-KINJO, Paulo Renato. Serviço web para múltiplos clientes: projetando aplicações baseadas na arquitetura REST. 2017. Disponível em:https://www.academia.edu/33258655/SERVI%C3%87O_WEB_PARA_M%C3%9ALTIPLOS_CLIENTES_PROJETANDO_APLICA%C3%87%C3%95ES_BASEADAS_NA_ARQUITETURA_REST_1. Acesso em: 17 out. 2024.
+KINJO, Paulo Renato. Serviço web para múltiplos clientes: projetando aplicações baseadas na arquitetura REST. 2017. Disponível em: https://www.academia.edu/33258655/SERVI%C3%87O_WEB_PARA_M%C3%9ALTIPLOS_CLIENTES_PROJETANDO_APLICA%C3%87%C3%95ES_BASEADAS_NA_ARQUITETURA_REST_1. Acesso em: 17 out. 2024.
 
 TELLES, Diego. Princípios de uma API REST. 2023. Disponível em: https://unicorncoder.medium.com/princ%C3%ADpios-de-uma-api-rest-c8e08c2ba331. Acesso em: 17 out. 2024.
