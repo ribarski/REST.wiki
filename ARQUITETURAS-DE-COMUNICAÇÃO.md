@@ -5,7 +5,8 @@ padronização traz uma enorme complexidade, mesmo com a existência de protocol
 
 2 REST
 
-Nos últimos anos, a utilização dos serviços REST tem crescido de forma constante, "principalmente em APIs públicas, e ASP.NET Web API é a plataforma ideal para a crianção de aplicações RESTful sob a plataforma .NET da microsoft."(Siécola, 2016, p 3). Seguindo os princípios e padrões:
+Nos últimos anos, a utilização da arquitetura REST se tornou evidente. Sua popularidade contribui para sua fundamentação, mas é essencial compreender o que é REST e em qual contexto deve ser aplicada, como afirma (KINJO, 2017), "REST não é um padrão
+que precisa ser seguido, e sim um guia para auxiliar a projetar serviços".
 
 2.1 Cliente/Servidor
 
@@ -39,8 +40,8 @@ Este princípio permite que aplicações carreguem código no cliente assincrona
 
 FIELDING, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. 2000. Disponível em: https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf. Acesso em: 17 out. 2024.
 
-LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www.alura.com.br/artigos/rest-conceito-e-fundamentos. Acesso em: 17 out. 2024.
+KINJO, Paulo Renato. Serviço web para múltiplos clientes: projetando aplicações baseadas na arquitetura REST. 2017. Disponível em:https://www.academia.edu/33258655/SERVI%C3%87O_WEB_PARA_M%C3%9ALTIPLOS_CLIENTES_PROJETANDO_APLICA%C3%87%C3%95ES_BASEADAS_NA_ARQUITETURA_REST_1. Acesso em: 17 out. 2024.
 
-SIÉCOLA, Paulo. Web Services REST com ASP.NET Web API e Windows Azure. 2016. Disponível em: https://github.com/free-educa/books/blob/main/books/Web%20Services%20REST%20com%20ASP%20.NET%20Web%20API%20e%20Windows%20Azure.pdf. Acesso em: 17 out. 2024.
+LIMA, Guilherme. REST: Conceito e fundamentos. 2020. Disponível em: https://www.alura.com.br/artigos/rest-conceito-e-fundamentos. Acesso em: 17 out. 2024.
 
 TELLES, Diego. Princípios de uma API REST. 2023. Disponível em: https://unicorncoder.medium.com/princ%C3%ADpios-de-uma-api-rest-c8e08c2ba331. Acesso em: 17 out. 2024.
