@@ -10,7 +10,7 @@ que precisa ser seguido, e sim um guia para auxiliar a projetar serviços".
 
 2.1 Cliente/Servidor
 
-Escalabilidade e flexibilidade são essenciais nesse pilar. Ao separar as responsabilidades da interface do armazenamento de dados, possibilitamos que os componentes evoluam em sintonia com os avanços da internet.(Fielding, 2000, p. 78). Essa abordagem não apenas otimiza a performance, mas também facilita a adaptação a novas tecnologias, garantindo que o sistema permaneça relevante e eficiente ao longo do tempo.
+Escalabilidade e flexibilidade são essenciais nesse pilar. Ao separar as responsabilidades da interface do armazenamento de dados, possibilitamos que os componentes evoluam em sintonia com os avanços da internet (Fielding, 2000, p. 78). Essa abordagem não apenas otimiza a performance, mas também facilita a adaptação a novas tecnologias, garantindo que o sistema permaneça relevante e eficiente ao longo do tempo.
 
 2.2 Stateless
 
@@ -18,7 +18,7 @@ Define-se 3 pontos, "visibility", visibilidade para identificar a requisição a
  
 2.3 Cache
 
-Nesse ponto temos vantagens e desvantagens como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida pois reduz o tempo de resposta da aplicação, em contraponto, o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor, por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
+Nesse ponto temos vantagens e desvantagens, como cita Fielding (2000, p. 81), a vantagem de armazenar a requisição HTTP em cache é ter uma aplicação mais rápida, pois reduz o tempo de resposta da aplicação, em contraponto, o nível de confiabilidade é menor pelo fato das solicitações não terem sidas enviadas diretamente ao servidor, por isso é indispensável comunicar ao cliente quando uma requisição pode ser cacheada.
 
 2.4 Interface Uniforme
 
